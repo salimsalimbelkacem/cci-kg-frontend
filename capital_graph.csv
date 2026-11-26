@@ -1,0 +1,488 @@
+depth,row_type,id,name,layer,relation,relation_type,connects_to,etype,volume,source,author,evidence
+0,CONCEPT,F07,Capital,L1,degree=26 centrality=21.2 density=0.08 L4=2,,,,,,,
+1,RELATION,,,,is,structural,Value (L1),,,Vol.I Ch.4,,
+1,RELATION,,,,presupposes,structural,Labour-Power (L1),,,Vol.I Ch.6,,
+1,RELATION,,,,governs,structural,Labour-Power (L1),,,Vol.I Ch.23,,
+1,RELATION,,,,requires,structural,Labour-Power (L1),,,Vol.II Ch.1,,
+1,RELATION,,,,is,structural,Exploitation (L1),,,Vol.I Ch.24 S1,,
+1,RELATION,,,,is_composed_of,structural,Constant Capital (L2),,,Vol.I Ch.8,,
+1,RELATION,,,,splits_into,structural,Constant Capital (L2),,,Vol.II Ch.1,,
+1,RELATION,,,,is_composed_of,structural,Variable Capital (L2),,,Vol.I Ch.8,,
+1,RELATION,,,,circulates_through,structural,Circulation (L2),,,Vol.II Ch.1,,
+1,RELATION,,,,negates,contradictory,Capital (L1),,,Vol.I Ch.32,,
+1,RELATION,,,,is_not_thing_but,criticism,Capitalist Prod. Relations (L1),,,Vol.III Ch.48,,
+2,INSTANCE,E-V1-009,M-C-M' formula vs C-M-C,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.4,,The circuit M-C-M' does not owe its content to any qualitative difference between its extremes but solely to their quant
+2,INSTANCE,E-V3-085,Turgot on capital,L4,critiques_via,,,E4 (Author),Vol.III,Vol.III Ch.36,A.R.J. Turgot,
+0,CONCEPT,F06,Surplus Value,L1,degree=24 centrality=17.8 density=0.08 L4=2,,,,,,,
+1,RELATION,,,,forms_basis_of,structural,Capital (L1),,,Vol.I Ch.4,,
+1,RELATION,,,,splits_into,structural,Rate of Profit (L2),,,Vol.I Ch.24 S1,,
+1,RELATION,,,,divides_into,structural,Rate of Profit (L2),,,Vol.III Ch.15,,
+1,RELATION,,,,splits_into_interest_and,structural,Rate of Profit (L2),,,Vol.III Ch.21,,
+1,RELATION,,,,transforms_into,transformational,Accumulation (L2),,,Vol.I Ch.24 S1,,
+1,RELATION,,,,transforms_into,transformational,Rate of Profit (L2),,,Vol.III Ch.1,,
+1,RELATION,,,,enables,instrumental,Expanded Reproduction (L2),,,Vol.I Ch.24 S1,,
+1,RELATION,,,,appears_as,criticism,Rate of Profit (L2),,,Vol.III Ch.1,,
+2,INSTANCE,E-V1-012,10 lbs cotton -> yarn surplus value example,L4,exemplifies,,,E6 (Commodity),Vol.I,Vol.I Ch.7 S2,,"Cotton 10s., spindles 2s., labour-power 3s. Total 15s. Product 18s. Surplus value = 3s."
+2,INSTANCE,E-V1-078,Destutt de Tracy on profit,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.22,Destutt de Tracy,
+0,CONCEPT,F02,Value,L1,degree=18 centrality=14.9 density=0.22 L4=4,,,,,,,
+1,RELATION,,,,determines,structural,Price (L3),,,Vol.I Ch.1 S3,,
+1,RELATION,,,,regulates,structural,Price (L3),,,Vol.III Ch.10,,
+1,RELATION,,,,manifests_as,structural,Exchange-Value (L1),,,Vol.I Ch.1 S1,,
+1,RELATION,,,,is_expressed_by,structural,Form of Value (L2),,,Vol.I Ch.1 S3,,
+1,RELATION,,,,becomes,transformational,Capital (L1),,,Vol.I Ch.4,,
+2,INSTANCE,E-V1-005,Petty on labour theory of value,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.1 S1,William Petty,
+2,INSTANCE,E-V1-085,Ricardo on value,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.1,David Ricardo,
+2,INSTANCE,E-V1-090,Corn as value standard,L4,materializes_as,,,E6 (Commodity),Vol.I,Vol.I Ch.1 S3,,
+2,INSTANCE,E-V1-091,Iron as value equivalent,L4,materializes_as,,,E6 (Commodity),Vol.I,Vol.I Ch.1 S3,,
+0,CONCEPT,F10,Capitalist Prod. Relations,L1,degree=20 centrality=14.5 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,reproduces,structural,Labour-Power (L1),,,Vol.I Ch.33,,
+1,RELATION,,,,necessitates,structural,Exploitation (L1),,,Vol.I Ch.7 S2,,
+1,RELATION,,,,is_historical_not_absolute,criticism,Capital (L1),,,Vol.III Ch.15,,
+0,CONCEPT,F08,Labour-Power,L1,degree=16 centrality=13.0 density=0.19 L4=3,,,,,,,
+1,RELATION,,,,is,structural,Commodity (L1),,,Vol.I Ch.6,,
+1,RELATION,,,,creates,structural,Value (L1),,,Vol.I Ch.8,,
+1,RELATION,,,,generates,structural,Surplus Value (L1),,,Vol.I Ch.6,,
+1,RELATION,,,,appears_as,criticism,Price (L3),,,Vol.I Ch.7 S2,,
+2,INSTANCE,E-V1-011,Free labourer -- double freedom,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.6,,"Free in the double sense: as a free man he can dispose of his labour-power, and he has no other commodity for sale."
+2,INSTANCE,E-V1-077,Ricardo on natural price of labour,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.22,David Ricardo,
+2,INSTANCE,E-V1-103,Corn Laws repeal 1846,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.15 S7,,
+0,CONCEPT,F09,Exploitation,L1,degree=12 centrality=7.8 density=1.17 L4=14,,,,,,,
+1,RELATION,,,,is_reproduced_by,structural,Simple Reproduction (L2),,,Vol.I Ch.23,,
+1,RELATION,,,,is_extraction_of,structural,Surplus Labour Time (L2),,,Vol.I Ch.9 S1,,
+1,RELATION,,,,is_concealed_by,criticism,Price (L3),,,Vol.I Ch.19,,
+1,RELATION,,,,reveals_basis_of,criticism,Capital (L1),,,Vol.I Ch.6,,
+2,INSTANCE,E-V1-015,Dr. Arledge on potter degeneration,L4,evidences,,,E3 (Quantitative),Vol.I,Vol.I Ch.10 S3,Dr. J.T. Arledge,"The potters as a class represent a degenerated population, both physically and morally. They are stunted in growth, ill-"
+2,INSTANCE,E-V1-018,Lace manufacture consumption rates,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.15 S8d,,Of 686 female lace-makers age 17-24: consumption rate 1852 -- 1 in 45; 1861 -- 1 in 8.
+2,INSTANCE,E-V1-045,Truck system,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.15 S9,,
+2,INSTANCE,E-V1-054,"Manchester infant mortality 26,125 per 100,000",L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.15 S3a,,
+2,INSTANCE,E-V1-056,Pulmonary mortality index Manchester 263,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.15 / Vol.III Ch.5,,
+2,INSTANCE,E-V1-059,Lace workshop 67-100 cubic feet per person,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.15 S8d,,
+2,INSTANCE,E-V1-062,Mortality: agriculture 743 vs tailors 958,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.10 S4,,
+2,INSTANCE,E-V1-098,Silk industry Leek/Congleton,L4,exemplifies,,,E2 (Industry),Vol.I,Vol.I Ch.15,,
+2,INSTANCE,E-V1-104,"Leek silk women mortality 856 per 100,000",L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.III Ch.5,,
+2,INSTANCE,E-V1-105,Nottingham lace 1-in-45 to 1-in-8,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.15 S8d,,
+2,INSTANCE,E-V3-080,Pulmonary mortality table by district,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.5,,"Manchester 263, Leeds 218, Preston 220, Derby 198 per 100,000 vs agricultural districts 100."
+2,INSTANCE,E-V3-082,Berkhampstead straw-plaiting mortality,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.5,,"Straw plaiting (women): men 219, women 578 deaths per 100,000 from pulmonary disease ages 15-25."
+2,INSTANCE,E-V3-083,Leek silk mortality women,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.5,,
+2,INSTANCE,E-V3-084,Dr. Simon on ventilation and lung disease,L4,evidences,,,E4 (Author),Vol.III,Vol.III Ch.5,Dr. John Simon,
+0,CONCEPT,F01,Commodity,L1,degree=10 centrality=7.4 density=0.1 L4=1,,,,,,,
+1,RELATION,,,,generates,structural,Exchange-Value (L1),,,Vol.I Ch.1 S1,,
+1,RELATION,,,,is_unity_of,contradictory,Value (L1),,,Vol.I Ch.1 S2,,
+1,RELATION,,,,is_unity_of,contradictory,Use-Value (L1),,,Vol.I Ch.1 S2,,
+1,RELATION,,,,is_perishable_limiting,contradictory,Circulation (L2),,,Vol.II Ch.5,,
+1,RELATION,,,,exposes_contradictions_of,criticism,Capitalist Prod. Relations (L1),,,Vol.I Ch.1 S4,,
+2,INSTANCE,E-V1-088,Yarn -- Marx's principal commodity example,L4,materializes_as,,,E6 (Commodity),Vol.I,Vol.I Ch.7,,
+0,CONCEPT,F04,Exchange-Value,L1,degree=5 centrality=4.1 density=0.0 L4=0,,,,,,,
+0,CONCEPT,F03,Use-Value,L1,degree=4 centrality=3.3 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,contradicts,contradictory,Value (L1),,,Vol.I Ch.1 S2,,
+0,CONCEPT,F05,Abstract Labour,L1,degree=6 centrality=3.3 density=0.17 L4=1,,,,,,,
+1,RELATION,,,,forms_basis_of,structural,Value (L1),,,Vol.I Ch.1 S1,,
+1,RELATION,,,,negates,contradictory,Concrete Labour (L2),,,Vol.I Ch.1 S2,,
+2,INSTANCE,E-V1-004,Franklin on labour as measure of value,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.1 S1,Benjamin Franklin,"Franklin is unconscious that by estimating the value of everything in labour, he makes abstraction from any difference i"
+,,,,,,,,,,,,
+0,CONCEPT,M25,Rate of Profit,L2,degree=27 centrality=15.0 density=0.44 L4=12,,,,,,,
+1,RELATION,,,,is_goad_of,structural,Capitalist Prod. Relations (L1),,,Vol.III Ch.15,,
+1,RELATION,,,,falling_generates,contradictory,Economic Crises (L3),,,Vol.III Ch.15,,
+1,RELATION,,,,falling_stimulates,contradictory,Financial Speculation (L3),,,Vol.III Ch.15,,
+1,RELATION,,,,falling_accelerates,contradictory,Centralization (L2),,,Vol.III Ch.15,,
+1,RELATION,,,,equalizes_into,transformational,Price (L3),,,Vol.III Ch.10,,
+1,RELATION,,,,tendency_reveals_historicity_of,criticism,Capitalist Prod. Relations (L1),,,Vol.III Ch.15,,
+1,RELATION,,,,is_mystified_form_of,criticism,Rate of Surplus Value (L2),,,Vol.III Ch.13,,
+2,INSTANCE,E-V3-004,Ricardo on theory of profit,L4,critiques_via,,,E4 (Author),Vol.III,Vol.III Ch.2,David Ricardo,
+2,INSTANCE,E-V3-005,Malthus on profit,L4,critiques_via,,,E4 (Author),Vol.III,Vol.III Ch.2,Thomas Malthus,
+2,INSTANCE,E-V3-006,Profit rate 80c+20v+20s = 20%,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.3,,"Capital 80c + 20v, s'=100%, produces s=20, p'=20/(80+20)=20%. Same s' but different p' than 50c+50v case (=40%)."
+2,INSTANCE,E-V3-007,Profit rate falls as composition rises: numerical example,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.13,,80c+20v+20s -> p'=20%; 170c+30v+30s -> p'=15%. Rate falls from 20% to 15% though mass of profit grows.
+2,INSTANCE,E-V3-012,Adam Smith on falling profits,L4,critiques_via,,,E4 (Author),Vol.III,Vol.III Ch.13,Adam Smith,
+2,INSTANCE,E-V3-013,Law of tendency: productivity rise -> profit rate fall,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.13,,The progressive tendency of the general rate of profit to fall is just an expression peculiar to the capitalist mode of 
+2,INSTANCE,E-V3-014,Counteracting causes -- six listed,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.14,,Increasing intensity of exploitation; depression of wages below value; cheapening of constant capital; relative overpopu
+2,INSTANCE,E-V3-015,Ricardo on machinery and profit,L4,critiques_via,,,E4 (Author),Vol.III,Vol.III Ch.13,David Ricardo,
+2,INSTANCE,E-V3-019,Historical profit rate trends -- England,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.13-14,,Marx cites the general historical decline of profit rates in English industry through the 18th-19th centuries.
+2,INSTANCE,E-V3-020,Warwickshire hardware -- interest absorbs profit,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.26,,In hardware districts of Warwickshire and Staffordshire many orders declined because the rate of interest absorbed all t
+2,INSTANCE,E-V3-023,Foreign trade as counteracting cause,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.14,,Capital invested in foreign trade can yield a higher rate of profit because it competes with commodities produced under 
+2,INSTANCE,E-V3-024,Stock capital (joint-stock companies) as counteracting,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.14,,Joint-stock companies accept below-average profit rates that would be insufficient to motivate individual capitalists.
+0,CONCEPT,M12,Accumulation,L2,degree=17 centrality=10.6 density=0.29 L4=5,,,,,,,
+1,RELATION,,,,produces,structural,Imperialism (L3),,,Vol.I Ch.26,,
+1,RELATION,,,,produces,structural,Reserve Army of Labour (L2),,,Vol.I Ch.25,,
+1,RELATION,,,,increases,structural,Capital (L1),,,Vol.I Ch.24 S1,,
+1,RELATION,,,,raises,structural,Organic Composition (L2),,,Vol.I Ch.25 S1,,
+1,RELATION,,,,raises,structural,Organic Composition (L2),,,Vol.III Ch.13,,
+1,RELATION,,,,produces,structural,Concentration (L2),,,Vol.I Ch.25 S1,,
+1,RELATION,,,,produces_surplus_alongside,contradictory,Labour-Power (L1),,,Vol.III Ch.15,,
+1,RELATION,,,,polarises,contradictory,Exploitation (L1),,,Vol.I Ch.25 S1,,
+1,RELATION,,,,contradicts,contradictory,Rate of Profit (L2),,,Vol.III Ch.15,,
+1,RELATION,,,,generates,transformational,Centralization (L2),,,Vol.I Ch.25 S2,,
+1,RELATION,,,,requires_hoarding_of,instrumental,Money (L2),,,Vol.II Ch.1,,
+2,INSTANCE,E-V1-046,"Capital £6,000 -> £18,000 example",L4,exemplifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.25 S1,,
+2,INSTANCE,E-V1-047,Gladstone -- taxable income +20% in 8 years,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.25 S5,,
+2,INSTANCE,E-V1-060,Exports 1847-1866,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.25 S5,,
+2,INSTANCE,E-V1-064,UK trade 1854 £268M vs 1865 £490M,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.25 S5,,
+2,INSTANCE,E-V1-079,Senior on abstinence,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.24,Nassau Senior,
+0,CONCEPT,M11,Organic Composition,L2,degree=14 centrality=8.0 density=0.43 L4=6,,,,,,,
+1,RELATION,,,,in_agriculture_enables,structural,Ground Rent (L2),,,Vol.III Ch.48,,
+1,RELATION,,,,differentiates,structural,Capital (L1),,,Vol.III Ch.9,,
+1,RELATION,,,,determines,structural,Labour-Power (L1),,,Vol.I Ch.25 S2,,
+1,RELATION,,,,inversely_determines,structural,Rate of Profit (L2),,,Vol.III Ch.9,,
+1,RELATION,,,,rising_displaces_into,contradictory,Reserve Army of Labour (L2),,,Vol.I Ch.25,,
+1,RELATION,,,,contradicts,contradictory,Variable Capital (L2),,,Vol.I Ch.25 S2,,
+1,RELATION,,,,depresses,contradictory,Rate of Profit (L2),,,Vol.III Ch.13,,
+2,INSTANCE,E-V1-031,Carding engines 75 -> 12,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.15,,"We formerly had 75 carding engines, now we have 12, doing the same quantity of work."
+2,INSTANCE,E-V1-041,Looms/spindles vs employment 1860-1865,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.25 S2,,"Looms +11%, spindles +3%, engine-power +5%, persons employed -5½%."
+2,INSTANCE,E-V1-061,50c+50v -> 80c+20v composition shift,L4,exemplifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.25 S1,,
+2,INSTANCE,E-V3-003,Five capitals with different organic compositions,L4,exemplifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.8-9,,"Marx's table of five capitals (80c+20v, 70c+30v, 60c+40v, 85c+15v, 95c+5v) demonstrating divergence of value from price "
+2,INSTANCE,E-V3-008,"Same value composition, different organic composition",L4,exemplifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.8,,Two capitals may have same value composition but different organic composition if numerical equality results from raw ma
+2,INSTANCE,E-V3-009,Organic composition differences by sector,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.8-9,,Agriculture typically lower organic composition (more v relative to c) than heavy industry; produces above-average rate 
+0,CONCEPT,M22,Machinery,L2,degree=11 centrality=5.5 density=0.73 L4=8,,,,,,,
+1,RELATION,,,,raises,structural,Organic Composition (L2),,,Vol.I Ch.8,,
+1,RELATION,,,,raises,structural,Organic Composition (L2),,,Vol.III Ch.13,,
+1,RELATION,,,,displaces,contradictory,Labour-Power (L1),,,Vol.I Ch.15 S3,,
+1,RELATION,,,,contradicts,contradictory,Working Day (L2),,,Vol.I Ch.15 S4,,
+1,RELATION,,,,completes_real,transformational,Subsumption of Labour (L2),,,Vol.I Ch.15,,
+1,RELATION,,,,transforms,transformational,Capitalist Prod. Relations (L1),,,Vol.I Ch.32,,
+1,RELATION,,,,intensifies,instrumental,Absolute Surplus Value (L2),,,Vol.I Ch.15 S3,,
+1,RELATION,,,,serves_as_instrument,instrumental,Relative Surplus Value (L2),,,Vol.I Ch.15 S3,,
+2,INSTANCE,E-V1-022,Ure on factory as moral atmosphere,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.9 S3,Andrew Ure,
+2,INSTANCE,E-V1-029,Cotton spinning -- Manchester,L4,exemplifies,,,E2 (Industry),Vol.I,Vol.I Ch.15,,"One spinner now minds 2,200 spindles and produces not less than seven times as much yarn as in 1841."
+2,INSTANCE,E-V1-030,Self-acting mule -- displacement of men,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.15 S3a,,Its effect was to discharge the greater part of the men spinners and to retain adolescents and children.
+2,INSTANCE,E-V1-033,Power loom era 1770-1860,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.15 S5,,
+2,INSTANCE,E-V1-034,Nasmyth steam hammer,L4,materializes_as,,,E6 (Commodity),Vol.I,Vol.I Ch.15 S1,,"Weighs over 6 tons, strikes with vertical fall of 7 feet; child's-play to crush granite yet can drive a nail into soft w"
+2,INSTANCE,E-V1-065,Woollen manufacture -- stable hands despite growth,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.25 S2,,
+2,INSTANCE,E-V1-080,Ure on automatic factory,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.15 S4,Andrew Ure,
+2,INSTANCE,E-V1-086,Iron and steel production,L4,exemplifies,,,E2 (Industry),Vol.I,Vol.I Ch.15 S1,,
+0,CONCEPT,M14,Centralization,L2,degree=10 centrality=5.0 density=0.4 L4=4,,,,,,,
+1,RELATION,,,,negates,contradictory,Capital (L1),,,Vol.I Ch.32,,
+1,RELATION,,,,creates_material_basis_for,transformational,Imperialism (L3),,,Vol.III Ch.27 (Engels note),,
+1,RELATION,,,,intensifies,instrumental,Accumulation (L2),,,Vol.I Ch.32,,
+2,INSTANCE,E-V1-050,150 landlords own half of England,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.25 S5,,
+2,INSTANCE,E-V1-076,American Civil War -- centralisation effects,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.33,,"Colossal national debt, rise of financial aristocracy, most rapid centralisation of capital."
+2,INSTANCE,E-V3-022,Centralisation driven by falling profits,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.15,,Falling profit rate accelerates concentration into fewer hands; small capitals driven to speculation.
+2,INSTANCE,E-V3-064,Joint-stock companies -- socialisation of capital,L4,exemplifies,,,E5 (Institution),Vol.III,Vol.III Ch.27,,Joint-stock companies represent abolition of capital as private property within the framework of capitalist production i
+0,CONCEPT,M09,Relative Surplus Value,L2,degree=10 centrality=4.5 density=0.3 L4=3,,,,,,,
+1,RELATION,,,,presupposes,structural,Capitalist Prod. Relations (L1),,,Vol.I Ch.13,,
+1,RELATION,,,,requires,structural,Productive Labour (L2),,,Vol.I Ch.12,,
+1,RELATION,,,,is_produced_by,structural,Necessary Labour Time (L2),,,Vol.I Ch.12,,
+1,RELATION,,,,counteracts_fall_of,instrumental,Rate of Profit (L2),,,Vol.III Ch.14,,
+2,INSTANCE,E-V1-032,Gilmour spinners -- one-third reduction,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.15,,New machinery is fully one-third less in wages and hands.
+2,INSTANCE,E-V1-037,Factory inspectors on intensification mortality,L4,evidences,,,E3 (Quantitative),Vol.I,Vol.I Ch.15 S3b,,Exhausting excitement to mind the machinery seems not unlikely to be a cause of excess mortality from lung disease.
+2,INSTANCE,E-V1-038,Spindle count 300 -> 2200 (1841-1871),L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.15,,
+0,CONCEPT,D13,Interest-Bearing Capital [DISCOVERED],L2,degree=9 centrality=4.5 density=0.56 L4=5,,,,,,,
+1,RELATION,,,,is_basis_of,structural,Credit System (L3),,,Vol.III Ch.21,,
+1,RELATION,,,,generates,transformational,Fictitious Capital (L3),,,Vol.III Ch.29,,
+2,INSTANCE,E-V3-030,M-M' formula -- most fetishised form,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.24,,"Money creating more money, self-expanding value, without the process that mediates the two extremes."
+2,INSTANCE,E-V3-031,Interest as part of profit -- division of surplus value,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.21-23,,"Gross profit divides into profit of enterprise and interest; division regulated by competition, not by any law."
+2,INSTANCE,E-V3-047,Interest rate rise January-November 1847,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.25-26,,Banking discount rate rose from 3-3½% in January 1847 to 7% in April and 10% in November.
+2,INSTANCE,E-V3-051,Overstone on value of money capital,L4,critiques_via,,,E4 (Author),Vol.III,Vol.III Ch.26,Lord Overstone (Samuel Jones Lloyd),
+2,INSTANCE,E-V3-062,Interest rate historical data,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.22,,Marx cites historical interest rate data showing secular decline alongside falling profit rate.
+0,CONCEPT,M27,Circulation,L2,degree=10 centrality=4.0 density=0.3 L4=3,,,,,,,
+1,RELATION,,,,requires_continuity_of,structural,Capitalist Prod. Relations (L1),,,Vol.II Ch.4,,
+1,RELATION,,,,limits,contradictory,Surplus Value (L1),,,Vol.II Ch.5,,
+1,RELATION,,,,ties_up,contradictory,Capital (L1),,,Vol.II Ch.1,,
+1,RELATION,,,,generates_appearance_of,criticism,Price (L3),,,Vol.II Ch.5,,
+1,RELATION,,,,does_not_create,criticism,Value (L1),,,Vol.II Ch.6,,
+1,RELATION,,,,mystifies,criticism,Productive Labour (L2),,,Vol.II Ch.5,,
+1,RELATION,,,,mediates,mediation,Capital (L1),,,Vol.I Ch.24 S1,,
+1,RELATION,,,,mediates,mediation,Capital (L1),,,Vol.II Ch.2,,
+1,RELATION,,,,intertwines_individual_capitals_into,mediation,Capitalist Prod. Relations (L1),,,Vol.II Ch.18,,
+2,INSTANCE,E-V1-010,Mercantilists on profit from alienation,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.5,Mercantilists (general),
+2,INSTANCE,E-V2-001,Three circuits of capital -- M-C...P...C'-M',L4,exemplifies,,,E1 (Historical),Vol.II,Vol.II Ch.1-4,,"Money capital circuit, productive capital circuit, and commodity capital circuit as three forms of the same industrial c"
+2,INSTANCE,E-V2-010,Commodity examples in circuit: cotton->yarn->cloth,L4,materializes_as,,,E6 (Commodity),Vol.II,Vol.II Ch.1-4,,"Cotton purchased (M-C), transformed into yarn in production (P), sold as commodity capital (C'-M')."
+0,CONCEPT,M07,Variable Capital,L2,degree=4 centrality=3.6 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,generates,structural,Surplus Value (L1),,,Vol.I Ch.9 S1,,
+1,RELATION,,,,is_circulating_capital,structural,Circulation (L2),,,Vol.II Ch.8,,
+0,CONCEPT,M17,Working Day,L2,degree=8 centrality=3.5 density=1.38 L4=11,,,,,,,
+1,RELATION,,,,determines,structural,Absolute Surplus Value (L2),,,Vol.I Ch.10,,
+1,RELATION,,,,is_composed_of,structural,Necessary Labour Time (L2),,,Vol.I Ch.12,,
+1,RELATION,,,,is_composed_of,structural,Surplus Labour Time (L2),,,Vol.I Ch.12,,
+1,RELATION,,,,is_contested_between,contradictory,Capitalist Prod. Relations (L1),,,Vol.I Ch.10,,
+2,INSTANCE,E-V1-014,J. Murray -- potteries nightwork,L4,evidences,,,E3 (Quantitative),Vol.I,Vol.I Ch.10 S3,,"J. Murray, 12 years old: I worked all night last night till 6 o'clock this morning. I have not been in bed since the nig"
+2,INSTANCE,E-V1-016,Lucifer match manufacture,L4,exemplifies,,,E2 (Industry),Vol.I,Vol.I Ch.10 S3,,Half the workers are children under thirteen. The manufacture is so unhealthy that only the most miserable part of the l
+2,INSTANCE,E-V1-017,Bakeries -- overwork conditions,L4,exemplifies,,,E2 (Industry),Vol.I,Vol.I Ch.10 S3,,Journeyman bakers scarcely finish one batch before beginning the next. Full-priced bakers work from about 11 at night ti
+2,INSTANCE,E-V1-020,Smith (Manchester) -- 78½ hours per week,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.8,,"The average work for the last 18 months has been at the very least 7 days, 5 hours, or 78½ hours a week."
+2,INSTANCE,E-V1-023,Factory Act of 1833,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.10 S6,,
+2,INSTANCE,E-V1-024,Factory Act of 1844,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.10 S6,,
+2,INSTANCE,E-V1-025,Ten Hours Act of 1847,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.10 S6,,
+2,INSTANCE,E-V1-026,Factory Act of 1850,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.10 S7,,
+2,INSTANCE,E-V1-095,Wallpaper printing industry,L4,exemplifies,,,E2 (Industry),Vol.I,Vol.I Ch.10 S3,,
+2,INSTANCE,E-V1-100,Factory Act 1864 extension,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.15 S9,,
+2,INSTANCE,E-V1-101,Factory Act 1867 comprehensive,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.15 S9,,
+0,CONCEPT,D03,Reserve Army of Labour [DISCOVERED],L2,degree=7 centrality=3.5 density=0.71 L4=5,,,,,,,
+1,RELATION,,,,is_concrete_form_of,structural,General Law of Accumulation (L2),,,Vol.I Ch.25,,
+1,RELATION,,,,depresses,contradictory,Wage Form (L2),,,Vol.I Ch.25,,
+1,RELATION,,,,enables,instrumental,Accumulation (L2),,,Vol.I Ch.25,,
+2,INSTANCE,E-V1-051,Irish emigration depopulation,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.25 S5f,,
+2,INSTANCE,E-V1-052,Cotton famine unemployment,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.25 S3,,
+2,INSTANCE,E-V1-081,Malthus on population,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.25 S3,Thomas Malthus,
+2,INSTANCE,E-V1-102,Poor Law 1834 -- forced migration,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.15 S7,,
+2,INSTANCE,E-V3-081,Cotton famine data -- Lancashire employment,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.6,,"Only 11.3% fully employed, 38% short time, 50.7% unemployed. Excluding Manchester: 8.5%, 38%, 53.5%."
+0,CONCEPT,D10,Cost Price [DISCOVERED],L2,degree=7 centrality=3.5 density=0.14 L4=1,,,,,,,
+1,RELATION,,,,deepens_mystification_of,criticism,Commodity Fetishism (L2),,,Vol.III Ch.1,,
+2,INSTANCE,E-V3-001,Cost price k=c+v from capitalist's view,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.1,,"For the capitalist the cost of the commodity is measured by expenditure of capital; for society, by expenditure of labou"
+0,CONCEPT,D12,Commercial Capital [DISCOVERED],L2,degree=8 centrality=3.5 density=0.5 L4=4,,,,,,,
+1,RELATION,,,,is_distinct_from,structural,Industrial Capital (L2),,,Vol.III Ch.21,,
+1,RELATION,,,,reduces,instrumental,Costs of Circulation (L2),,,Vol.III Ch.27,,
+2,INSTANCE,E-V3-025,Commercial capital -- appropriates but doesn't create surplus value,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.16-17,,
+2,INSTANCE,E-V3-026,Merchant houses -- historical role,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.20,,Historical dominance of merchant capital before industrial capitalism; subordinated production to commerce.
+2,INSTANCE,E-V3-027,Venetian and Hanseatic merchant capital,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.20,,
+2,INSTANCE,E-V3-028,Commercial profit reduces average rate,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.17,,"Commercial capital enters into equalisation of profit rate, reducing the average rate for industrial capital."
+0,CONCEPT,M05,Money,L2,degree=8 centrality=3.3 density=0.25 L4=2,,,,,,,
+1,RELATION,,,,transforms_into,transformational,Capital (L1),,,Vol.I Ch.4,,
+1,RELATION,,,,measures,instrumental,Value (L1),,,Vol.I Ch.3 S1,,
+1,RELATION,,,,mediates,mediation,Class Struggle (L3),,,Vol.I Ch.4,,
+2,INSTANCE,E-V1-003,Gold as money commodity,L4,materializes_as,,,E6 (Commodity),Vol.I,Vol.I Ch.1 S3,,Gold is now money with reference to all other commodities only because it was previously a simple commodity.
+2,INSTANCE,E-V2-023,Money material reproduction -- gold mining,L4,exemplifies,,,E2 (Industry),Vol.II,Vol.II Ch.20 S12,,"Gold mining as industry belonging to Dept I, replacing worn-out money and supplying material for additional money circul"
+0,CONCEPT,M04,Form of Value,L2,degree=6 centrality=3.2 density=0.5 L4=3,,,,,,,
+1,RELATION,,,,develops_into,transformational,Money (L2),,,Vol.I Ch.1 S3,,
+2,INSTANCE,E-V1-001,Linen-coat exchange equation,L4,exemplifies,,,E6 (Commodity),Vol.I,Vol.I Ch.1 S3,,"20 yards of linen = 1 coat, or 20 yards of linen are worth 1 coat."
+2,INSTANCE,E-V1-002,Expanded form of value -- commodity series,L4,exemplifies,,,E6 (Commodity),Vol.I,Vol.I Ch.1 S3,,20 yards of linen = 1 coat or = 10 lbs tea or = 40 lbs coffee or = 1 quarter corn or = 2 ounces gold
+2,INSTANCE,E-V1-006,Aristotle on exchange and equality,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.1 S3,Aristotle,The peculiar conditions of the society in which he lived alone prevented him from discovering what this relation of equa
+0,CONCEPT,M08,Absolute Surplus Value,L2,degree=6 centrality=3.0 density=1.5 L4=9,,,,,,,
+1,RELATION,,,,complements,structural,Relative Surplus Value (L2),,,Vol.I Ch.12,,
+1,RELATION,,,,forms_basis_of,structural,Relative Surplus Value (L2),,,Vol.I Ch.16,,
+2,INSTANCE,E-V1-013,Staffordshire potteries child labour,L4,exemplifies,,,E2 (Industry),Vol.I,Vol.I Ch.10 S3,,"William Wood, 9 years old, was 7 years and 10 months when he began to work. He came every day at 6 a.m. and left off abo"
+2,INSTANCE,E-V1-019,Lancashire relay system -- beds never cold,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.10 S3,,The day-set getting into the beds that the night-set had just quitted. It is a common tradition in Lancashire that the b
+2,INSTANCE,E-V1-021,Senior's last hour argument,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.9 S3,Nassau Senior,
+2,INSTANCE,E-V1-027,Children's Employment Commission 1863,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.10 S3,,
+2,INSTANCE,E-V1-028,Mary Anne Walkley -- millinery death,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.10 S3,,"Mary Anne Walkley, 20 years old, died from overwork in a fashionable millinery shop, having worked 26½ hours without int"
+2,INSTANCE,E-V1-057,Parish workhouse children to mills,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.15/31,,
+2,INSTANCE,E-V1-058,Lace workshops -- children from age 5,L4,exemplifies,,,E2 (Industry),Vol.I,Vol.I Ch.15 S8d,,
+2,INSTANCE,E-V1-096,Railway construction,L4,exemplifies,,,E2 (Industry),Vol.I,Vol.I Ch.10 S3,,
+2,INSTANCE,E-V1-097,Straw-plaiting domestic industry,L4,exemplifies,,,E2 (Industry),Vol.I,Vol.I Ch.15 S8d,,
+0,CONCEPT,D01,Commodity Fetishism [DISCOVERED],L2,degree=7 centrality=3.0 density=0.14 L4=1,,,,,,,
+1,RELATION,,,,originates_in,structural,Commodity (L1),,,Vol.I Ch.1 S4,,
+1,RELATION,,,,mystifies,criticism,Abstract Labour (L1),,,Vol.I Ch.1 S4,,
+2,INSTANCE,E-V1-007,Table as commodity -- fetishism illustration,L4,exemplifies,,,E6 (Commodity),Vol.I,Vol.I Ch.1 S4,,"So soon as it steps forth as a commodity, it is changed into something transcendent."
+0,CONCEPT,D02,Cooperation [DISCOVERED],L2,degree=7 centrality=3.0 density=0.57 L4=4,,,,,,,
+1,RELATION,,,,generates_new_productive_power_of,structural,Capital (L1),,,Vol.I Ch.13,,
+1,RELATION,,,,is_first_form_of,transformational,Subsumption of Labour (L2),,,Vol.I Ch.13,,
+1,RELATION,,,,develops_into,transformational,Machinery (L2),,,Vol.I Ch.13,,
+2,INSTANCE,E-V1-036,Babbage on division of labour,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.14 S5,Charles Babbage,
+2,INSTANCE,E-V1-042,Adam Smith -- division of labour conflation,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.14 S4,Adam Smith,
+2,INSTANCE,E-V1-083,Babbage principle,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.14 S5,Charles Babbage,
+2,INSTANCE,E-V1-092,Asiatic and Egyptian colossal works,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.13,,
+0,CONCEPT,D05,Wage Form [DISCOVERED],L2,degree=7 centrality=3.0 density=0.71 L4=5,,,,,,,
+1,RELATION,,,,conceals,criticism,Surplus Value (L1),,,Vol.I Ch.19,,
+1,RELATION,,,,presents_as_price_of,mediation,Labour-Power (L1),,,Vol.III Ch.1,,
+2,INSTANCE,E-V1-043,Wage as masked form,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.19,,Wages are only a masked form for the value or price of labour-power.
+2,INSTANCE,E-V1-044,Adam Smith on wages as price of labour,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.19,Adam Smith,
+2,INSTANCE,E-V1-053,Self-acting minders wages 8s. 11d.,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.15,,
+2,INSTANCE,E-V1-063,Coventry ribbon weaving wage collapse,L4,exemplifies,,,E2 (Industry),Vol.I,Vol.I Ch.15 S5,,
+2,INSTANCE,E-V1-084,Adam Smith on wages,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.19,Adam Smith,
+0,CONCEPT,D11,Competition [DISCOVERED],L2,degree=7 centrality=3.0 density=0.29 L4=2,,,,,,,
+1,RELATION,,,,enforces,instrumental,Value (L1),,,Vol.III Ch.10,,
+1,RELATION,,,,drives,instrumental,Accumulation (L2),,,Vol.I Ch.24,,
+1,RELATION,,,,drives,instrumental,Centralization (L2),,,Vol.III Ch.15,,
+2,INSTANCE,E-V3-002,Profit rate equalisation across branches,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.9-10,,Competition among capitals of different organic compositions produces price of production = cost price + average profit.
+2,INSTANCE,E-V3-010,Average rate of profit -- equalization mechanism,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.10,,Capitals migrate from low-profit to high-profit sectors until rates equalize at the general rate.
+0,CONCEPT,M16,Expanded Reproduction,L2,degree=6 centrality=2.8 density=0.33 L4=2,,,,,,,
+1,RELATION,,,,requires_proportionality_between,structural,Constant Capital (L2),,,Vol.II Ch.21,,
+1,RELATION,,,,requires,structural,Realization (L2),,,Vol.I Ch.24 S1,,
+1,RELATION,,,,transforms,transformational,Surplus Value (L1),,,Vol.II Ch.21,,
+1,RELATION,,,,requires,instrumental,Realization (L2),,,Vol.II Ch.21,,
+2,INSTANCE,E-V2-014,Expanded reproduction schema -- Year 1,L4,exemplifies,,,E3 (Quantitative),Vol.II,Vol.II Ch.21,,I: 4000c+1000v+1000s; II: 1500c+376v+376s. Part of surplus value capitalised in both departments.
+2,INSTANCE,E-V2-017,Ricardo on accumulation and reproduction,L4,critiques_via,,,E4 (Author),Vol.II,Vol.II Ch.20,David Ricardo,
+0,CONCEPT,M13,Concentration,L2,degree=5 centrality=2.5 density=0.2 L4=1,,,,,,,
+1,RELATION,,,,raises,structural,Organic Composition (L2),,,Vol.III Ch.15,,
+1,RELATION,,,,evolves_into,transformational,Centralization (L2),,,Vol.I Ch.32,,
+2,INSTANCE,E-V1-049,Railway capital 1854-1864,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.25 S5,,
+0,CONCEPT,M15,Simple Reproduction,L2,degree=6 centrality=2.5 density=0.67 L4=4,,,,,,,
+1,RELATION,,,,perpetuates,structural,Capitalist Prod. Relations (L1),,,Vol.I Ch.23,,
+1,RELATION,,,,requires_equilibrium,structural,Capitalist Prod. Relations (L1),,,Vol.II Ch.20,,
+1,RELATION,,,,is_component_of,structural,Expanded Reproduction (L2),,,Vol.II Ch.20,,
+1,RELATION,,,,reproduces,structural,Productive Labour (L2),,,Vol.II Ch.20,,
+1,RELATION,,,,evolves_into,transformational,Expanded Reproduction (L2),,,Vol.I Ch.24 S1,,
+2,INSTANCE,E-V2-016,Smith's dogma -- resolving price into revenue,L4,critiques_via,,,E4 (Author),Vol.II,Vol.II Ch.19 S2,Adam Smith,
+2,INSTANCE,E-V2-019,J.S. Mill -- reproduces Smith's doctrine,L4,critiques_via,,,E4 (Author),Vol.II,Vol.II Ch.20,John Stuart Mill,
+2,INSTANCE,E-V2-020,Sismondi on capital and revenue,L4,critiques_via,,,E4 (Author),Vol.II,Vol.II Ch.19,Sismondi,
+2,INSTANCE,E-V2-021,Storch on revenue,L4,critiques_via,,,E4 (Author),Vol.II,Vol.II Ch.20 S9,Heinrich Storch,
+0,CONCEPT,M26,Primitive Accumulation,L2,degree=6 centrality=2.5 density=1.5 L4=9,,,,,,,
+1,RELATION,,,,dissolves,transformational,Class Struggle (L3),,,Vol.I Ch.32,,
+1,RELATION,,,,creates,transformational,Capital (L1),,,Vol.I Ch.26,,
+1,RELATION,,,,creates,transformational,Labour-Power (L1),,,Vol.I Ch.26,,
+1,RELATION,,,,creates,transformational,Capitalist Prod. Relations (L1),,,Vol.I Ch.26,,
+1,RELATION,,,,exposes_contradictions_of,criticism,Capitalist Prod. Relations (L1),,,Vol.I Ch.26,,
+2,INSTANCE,E-V1-066,Expropriation of English peasantry,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.27,,
+2,INSTANCE,E-V1-067,Clearing of Scottish Highlands,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.27,,"Duchess of Sutherland cleared 15,000 inhabitants; 794,000 acres converted."
+2,INSTANCE,E-V1-068,Enclosure Acts,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.27,,
+2,INSTANCE,E-V1-069,Bloody legislation against expropriated,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.28,,"Under Henry VIII, 72,000 put to death. Under Elizabeth, rogues to be whipped, branded; repeat offence, executed."
+2,INSTANCE,E-V1-070,Colonial system -- India,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.31,,
+2,INSTANCE,E-V1-071,Americas -- slavery and conquest,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.31,,"The discovery of gold and silver in America, the extirpation, enslavement and entombment in mines of the aboriginal popu"
+2,INSTANCE,E-V1-074,Wakefield on systematic colonisation,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.33,E.G. Wakefield,
+2,INSTANCE,E-V1-075,Swan River Settlement failure,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.33,,
+2,INSTANCE,E-V1-082,John Wade on mill-owner cruelty,L4,critiques_via,,,E4 (Author),Vol.I,Vol.I Ch.10,John Wade,
+0,CONCEPT,D04,Subsumption of Labour [DISCOVERED],L2,degree=6 centrality=2.5 density=0.67 L4=4,,,,,,,
+1,RELATION,,,,formal_corresponds_to,structural,Absolute Surplus Value (L2),,,Vol.I Ch.14,,
+1,RELATION,,,,real_corresponds_to,transformational,Relative Surplus Value (L2),,,Vol.I Ch.14,,
+2,INSTANCE,E-V1-039,Master Spinners' Defence Fund 1854,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.15 S4,,
+2,INSTANCE,E-V1-040,Factory code -- fines system,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.15 S4,,All punishments resolve into fines and deductions from wages; violation of laws more profitable to the capitalist than k
+2,INSTANCE,E-V1-093,Manufacture period 16th-18th c.,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.14,,
+2,INSTANCE,E-V1-094,Industrial Revolution 1770-1830,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.15 S1,,
+0,CONCEPT,D07,Turnover of Capital [DISCOVERED],L2,degree=6 centrality=2.5 density=0.67 L4=4,,,,,,,
+1,RELATION,,,,multiplies_annual,structural,Rate of Surplus Value (L2),,,Vol.II Ch.16,,
+2,INSTANCE,E-V2-007,Annual vs decennial turnover periods,L4,exemplifies,,,E3 (Quantitative),Vol.II,Vol.II Ch.9,,The distinction between annual advances (circulating) and multi-year advances (fixed) retained importance even after Smi
+2,INSTANCE,E-V2-008,Turnover effects on annual rate of surplus value,L4,exemplifies,,,E3 (Quantitative),Vol.II,Vol.II Ch.16,,"Capital turned over 5 times annually with s'=100% produces annual rate s' = 500%, though single-turnover rate remains 10"
+2,INSTANCE,E-V2-011,Wood drying as production time exceeding labour time,L4,exemplifies,,,E2 (Industry),Vol.II,Vol.II Ch.13,,"Drying of wood as example where production time vastly exceeds actual labour time, extending turnover period."
+2,INSTANCE,E-V2-012,Agriculture -- seasonal production cycle,L4,exemplifies,,,E2 (Industry),Vol.II,Vol.II Ch.13,,Agriculture as paradigmatic case where natural conditions determine production time independent of labour process.
+0,CONCEPT,D15,Ground Rent [DISCOVERED],L2,degree=5 centrality=2.5 density=2.4 L4=12,,,,,,,
+2,INSTANCE,E-V3-065,Differential rent I -- fertility differences,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.39,,"Four plots A, B, C, D of different fertility: rent arises from difference between individual and regulating price of pro"
+2,INSTANCE,E-V3-066,Differential rent II -- successive capital investments,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.40,,Additional capital invested on same land with diminishing returns produces differential rent II.
+2,INSTANCE,E-V3-067,Absolute rent -- low organic composition in agriculture,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.45,,Absolute rent possible because agricultural organic composition is below social average; value exceeds price of producti
+2,INSTANCE,E-V3-068,English agricultural rent data,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.37-46,,Marx cites rent statistics for English agriculture throughout the 19th century.
+2,INSTANCE,E-V3-070,Ricardo on theory of rent,L4,critiques_via,,,E4 (Author),Vol.III,Vol.III Ch.39-45,David Ricardo,
+2,INSTANCE,E-V3-071,Anderson on rent before Ricardo,L4,critiques_via,,,E4 (Author),Vol.III,Vol.III Ch.39,James Anderson,
+2,INSTANCE,E-V3-072,Malthus on rent,L4,critiques_via,,,E4 (Author),Vol.III,Vol.III Ch.39,Thomas Malthus,
+2,INSTANCE,E-V3-073,West on rent,L4,critiques_via,,,E4 (Author),Vol.III,Vol.III Ch.39,Edward West,
+2,INSTANCE,E-V3-074,Rodbertus on rent,L4,critiques_via,,,E4 (Author),Vol.III,Vol.III Ch.45,Karl Rodbertus,
+2,INSTANCE,E-V3-075,English agriculture as sector,L4,exemplifies,,,E2 (Industry),Vol.III,Vol.III Ch.37-47,,
+2,INSTANCE,E-V3-076,Mining rent -- minerals,L4,exemplifies,,,E2 (Industry),Vol.III,Vol.III Ch.46,,Mining rent as application of differential rent theory to non-agricultural production.
+2,INSTANCE,E-V3-077,Building rent -- urban land,L4,exemplifies,,,E2 (Industry),Vol.III,Vol.III Ch.46,,
+0,CONCEPT,M06,Constant Capital,L2,degree=5 centrality=2.0 density=0.4 L4=2,,,,,,,
+1,RELATION,,,,opposes,contradictory,Variable Capital (L2),,,Vol.I Ch.8,,
+1,RELATION,,,,transfers_value_to,instrumental,Commodity (L1),,,Vol.I Ch.8,,
+2,INSTANCE,E-V1-087,Coal as motive power,L4,materializes_as,,,E6 (Commodity),Vol.I,Vol.I Ch.15 S1,,
+2,INSTANCE,E-V1-089,Cotton as raw material,L4,materializes_as,,,E6 (Commodity),Vol.I,Vol.I Ch.8,,
+0,CONCEPT,M10,Rate of Surplus Value,L2,degree=4 centrality=2.0 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,expresses,structural,Exploitation (L1),,,Vol.I Ch.9 S1,,
+1,RELATION,,,,is_ratio_of,structural,Variable Capital (L2),,,Vol.I Ch.9 S1,,
+1,RELATION,,,,determines,structural,Rate of Profit (L2),,,Vol.III Ch.13,,
+1,RELATION,,,,is_amplified_by,instrumental,Turnover of Capital (L2),,,Vol.II Ch.16,,
+0,CONCEPT,M21,General Law of Accumulation,L2,degree=5 centrality=2.0 density=0.6 L4=3,,,,,,,
+1,RELATION,,,,produces,structural,Overproduction (L3),,,Vol.I Ch.25 S3,,
+1,RELATION,,,,governs,structural,Capitalist Prod. Relations (L1),,,Vol.I Ch.25 S1,,
+2,INSTANCE,E-V1-048,Gladstone -- wealth/misery polarization,L4,evidences,,,E4 (Author),Vol.I,Vol.I Ch.25 S5,W.E. Gladstone,
+2,INSTANCE,E-V1-055,Manchester life expectancy: bourgeois 38 vs worker 17,L4,quantifies,,,E3 (Quantitative),Vol.I,Vol.I Ch.15,,
+2,INSTANCE,E-V1-099,Mining industry conditions,L4,exemplifies,,,E2 (Industry),Vol.I,Vol.I Ch.25 S5,,
+0,CONCEPT,M23,Realization,L2,degree=6 centrality=2.0 density=0.17 L4=1,,,,,,,
+1,RELATION,,,,is_conditioned_by,structural,Commodity (L1),,,Vol.II Ch.1,,
+1,RELATION,,,,failure_triggers,contradictory,Economic Crises (L3),,,Vol.III Ch.15,,
+1,RELATION,,,,failure_generates,contradictory,Overproduction (L3),,,Vol.II Ch.15,,
+1,RELATION,,,,converts,instrumental,Surplus Value (L1),,,Vol.II Ch.1,,
+1,RELATION,,,,is_precondition_for,instrumental,Accumulation (L2),,,Vol.II Ch.21,,
+2,INSTANCE,E-V1-008,Salto mortale of the commodity,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.3 S2a,,The leap taken by value from the body of the commodity into the body of gold is the salto mortale of the commodity.
+0,CONCEPT,D08,Fixed & Circulating Capital [DISCOVERED],L2,degree=5 centrality=2.0 density=1.2 L4=6,,,,,,,
+1,RELATION,,,,determines_rate_of,structural,Turnover of Capital (L2),,,Vol.III Ch.9,,
+2,INSTANCE,E-V2-003,Adam Smith on fixed/circulating capital,L4,critiques_via,,,E4 (Author),Vol.II,Vol.II Ch.10-11,Adam Smith,
+2,INSTANCE,E-V2-004,Smith's confusion of c/v with fixed/circulating,L4,critiques_via,,,E4 (Author),Vol.II,Vol.II Ch.11,Adam Smith,
+2,INSTANCE,E-V2-005,Ricardo on fixed and circulating capital,L4,critiques_via,,,E4 (Author),Vol.II,Vol.II Ch.11,David Ricardo,
+2,INSTANCE,E-V2-006,10-year depreciation cycle -- machinery,L4,quantifies,,,E3 (Quantitative),Vol.II,Vol.II Ch.8,,"Quesnay correctly represents that the value of original advances need be replaced only piecemeal over a period of, say, "
+2,INSTANCE,E-V2-018,"Barton, Ramsay, Cherbuliez -- beyond Smith",L4,critiques_via,,,E4 (Author),Vol.II,Vol.II Ch.20,Barton/Ramsay/Cherbuliez,
+2,INSTANCE,E-V2-022,Fixed capital replacement -- wear and tear fund,L4,exemplifies,,,E3 (Quantitative),Vol.II,Vol.II Ch.20 S11,,Annual depreciation money accumulates as hoarded money until full replacement is needed; creates temporal asymmetry in r
+0,CONCEPT,D09,Reproduction Schema [DISCOVERED],L2,degree=5 centrality=2.0 density=0.6 L4=3,,,,,,,
+1,RELATION,,,,reveals_equilibrium_for,structural,Simple Reproduction (L2),,,Vol.III Ch.49,,
+1,RELATION,,,,disproportionality_leads_to,contradictory,Overproduction (L3),,,Vol.III Ch.10,,
+2,INSTANCE,E-V2-002,Quesnay's Tableau Économique,L4,critiques_via,,,E4 (Author),Vol.II,Vol.II Ch.19 S1,François Quesnay,
+2,INSTANCE,E-V2-013,"Simple reproduction schema: I(4000c+1000v+1000s), II(2000c+500v+500s)",L4,exemplifies,,,E3 (Quantitative),Vol.II,Vol.II Ch.20 S2,,Dept I: 4000c + 1000v + 1000s = 6000. Dept II: 2000c + 500v + 500s = 3000. Equilibrium: I(v+s) = IIc.
+2,INSTANCE,E-V2-025,Physiocrats as first systematic conception,L4,critiques_via,,,E4 (Author),Vol.II,Vol.II Ch.19 S1,Physiocrats (school),
+0,CONCEPT,D16,Trinity Formula [DISCOVERED],L2,degree=5 centrality=2.0 density=0.4 L4=2,,,,,,,
+1,RELATION,,,,is_culmination_of,structural,Commodity Fetishism (L2),,,Vol.III Ch.48,,
+1,RELATION,,,,includes,structural,Ground Rent (L2),,,Vol.III Ch.48,,
+1,RELATION,,,,severs_profit_from,criticism,Exploitation (L1),,,Vol.III Ch.48,,
+2,INSTANCE,E-V3-078,"Trinity Formula: Capital-Profit, Land-Rent, Labour-Wages",L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.48,,"Capital--profit; land--rent; labour--wages. This trinity formula, which at first blush contradicts all experience."
+2,INSTANCE,E-V3-079,Vulgar political economy on trinity,L4,critiques_via,,,E4 (Author),Vol.III,Vol.III Ch.48,Vulgar economists (general),
+0,CONCEPT,M03,Twofold Character of Labour,L2,degree=4 centrality=1.5 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,determines,structural,Value (L1),,,Vol.I Ch.1 S2,,
+1,RELATION,,,,determines,structural,Use-Value (L1),,,Vol.I Ch.1 S2,,
+0,CONCEPT,M19,Necessary Labour Time,L2,degree=4 centrality=1.5 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,reproduces,structural,Variable Capital (L2),,,Vol.I Ch.12,,
+0,CONCEPT,M20,Surplus Labour Time,L2,degree=4 centrality=1.5 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,forms_basis_of,structural,Surplus Value (L1),,,Vol.I Ch.8,,
+0,CONCEPT,M24,Industrial Capital,L2,degree=4 centrality=1.5 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,exists_simultaneously_in,structural,Capital (L1),,,Vol.II Ch.4,,
+1,RELATION,,,,subsumes,structural,Labour-Power (L1),,,Vol.I Ch.7 S1,,
+1,RELATION,,,,unifies,structural,Circulation (L2),,,Vol.II Ch.4,,
+1,RELATION,,,,assumes_form_of,transformational,Commodity (L1),,,Vol.II Ch.1,,
+1,RELATION,,,,assumes_form_of,transformational,Money (L2),,,Vol.II Ch.1,,
+0,CONCEPT,M01,Concrete Labour,L2,degree=3 centrality=1.2 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,creates,structural,Use-Value (L1),,,Vol.I Ch.1 S2,,
+0,CONCEPT,M02,Socially Necessary Labour,L2,degree=3 centrality=1.0 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,determines,structural,Value (L1),,,Vol.I Ch.1 S1,,
+1,RELATION,,,,determines,structural,Exchange-Value (L1),,,Vol.I Ch.1 S1,,
+1,RELATION,,,,determines,structural,Labour-Power (L1),,,Vol.I Ch.6,,
+0,CONCEPT,M18,Productive Labour,L2,degree=3 centrality=1.0 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,opposes,contradictory,Unproductive Labour (L3),,,Vol.I Ch.16,,
+1,RELATION,,,,counteracts_fall_of,instrumental,Rate of Profit (L2),,,Vol.III Ch.14,,
+0,CONCEPT,D06,Costs of Circulation [DISCOVERED],L2,degree=3 centrality=1.0 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,deducts_from,contradictory,Surplus Value (L1),,,Vol.II Ch.6,,
+,,,,,,,,,,,,
+0,CONCEPT,A04,Credit System,L3,degree=12 centrality=5.5 density=0.83 L4=10,,,,,,,
+1,RELATION,,,,produces_contradiction_within,contradictory,Capitalist Prod. Relations (L1),,,Vol.III Ch.27,,
+1,RELATION,,,,amplifies,instrumental,Financial Speculation (L3),,,Vol.III Ch.21-22,,
+1,RELATION,,,,enables,instrumental,Stocks & Shares (L3),,,Vol.III Ch.27,,
+1,RELATION,,,,enables_control_over_social,instrumental,Capital (L1),,,Vol.III Ch.27,,
+1,RELATION,,,,facilitates,instrumental,Centralization (L2),,,Vol.III Ch.27,,
+1,RELATION,,,,accelerates,instrumental,Circulation (L2),,,Vol.III Ch.27,,
+2,INSTANCE,E-V1-073,Bank of England founding,L4,regulates_instance,,,E5 (Institution),Vol.I,Vol.I Ch.31,,
+2,INSTANCE,E-V2-009,Credit system modifies individual turnover,L4,exemplifies,,,E1 (Historical),Vol.II,Vol.II Ch.9,,The credit system modifies turnover for the individual capitalist. On a social scale it modifies turnover only insofar a
+2,INSTANCE,E-V3-036,Capital doubles and trebles through credit,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.29,,"All capital seems to double itself, and sometimes treble itself, by the various modes in which the same capital appears "
+2,INSTANCE,E-V3-037,Bank of England operations,L4,regulates_instance,,,E5 (Institution),Vol.III,Vol.III Ch.25-34,,Central institution of English credit system; Marx analyses its role in every crisis from 1825 to 1857.
+2,INSTANCE,E-V3-048,Gold drain 1847 -- £9 million,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.25,,Gold worth at least nine million sent abroad; of this at least seven and a half million from the Bank of England treasur
+2,INSTANCE,E-V3-054,Palmer -- 39 years at Bank of England,L4,evidences,,,E4 (Author),Vol.III,Vol.III Ch.34,J. Horsley Palmer,
+2,INSTANCE,E-V3-056,Bank of England dividend 7% to 9% under Bank Act,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.26,,Bank dividend rose from 7% (1844) to 9% (1847); income tax now paid by Bank -- Act worked well for proprietors.
+2,INSTANCE,E-V3-058,"Overend, Gurney & Co.",L4,regulates_instance,,,E5 (Institution),Vol.III,Vol.III Ch.25,,"Samuel Gurney as head of the ill-famed firm of Overend, Gurney and Co., major discount house."
+2,INSTANCE,E-V3-059,Bill of exchange system,L4,regulates_instance,,,E5 (Institution),Vol.III,Vol.III Ch.25,,"Bills of exchange as primary instrument of commercial credit; drawn against commodities, creating chain of obligations."
+2,INSTANCE,E-V3-063,Cotton on Disraeli's questioning re Bank profits,L4,evidences,,,E4 (Author),Vol.III,Vol.III Ch.26,W. Cotton (Bank Director),
+0,CONCEPT,D14,Fictitious Capital [DISCOVERED],L3,degree=8 centrality=4.0 density=0.88 L4=7,,,,,,,
+1,RELATION,,,,constitutes,structural,Debt (L3),,,Vol.III Ch.29,,
+1,RELATION,,,,inflates,structural,Stocks & Shares (L3),,,Vol.III Ch.29,,
+2,INSTANCE,E-V3-032,Capitalisation -- formation of fictitious capital,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.29,,Every regularly repeated income is capitalised by calculating it on the basis of the average rate of interest.
+2,INSTANCE,E-V3-033,Government bonds as fictitious capital,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.29,,"The capital of the state debt remains purely fictitious; as soon as the promissory notes become unsaleable, the illusion"
+2,INSTANCE,E-V3-035,Banking capital -- mostly fictitious,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.29,,"Greater portion of banking capital is purely fictitious: bills of exchange, government securities, and stocks."
+2,INSTANCE,E-V3-044,Railway mania of 1840s,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.25,,Railway calls drained deposits from banks; commercial houses starved their business to invest in railways.
+2,INSTANCE,E-V3-049,Government bond depreciation October 1847,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.25,,Colossal depreciation of government paper and bonds compared between February and October 1847.
+2,INSTANCE,E-V3-060,South Sea Bubble,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.27,,
+2,INSTANCE,E-V3-069,Land price as capitalised rent,L4,exemplifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.46,,Land price = rent/interest rate. Land has no value (not produced by labour) but has a price; paradigmatic case of fictit
+0,CONCEPT,A06,Economic Crises,L3,degree=7 centrality=3.5 density=1.14 L4=8,,,,,,,
+1,RELATION,,,,manifests_contradiction_of,contradictory,Capitalist Prod. Relations (L1),,,Vol.III Ch.15,,
+1,RELATION,,,,temporarily_restores,contradictory,Rate of Profit (L2),,,Vol.III Ch.15,,
+2,INSTANCE,E-V1-035,Cotton boom-bust cycle 1770-1847,L4,exemplifies,,,E1 (Historical),Vol.I,Vol.I Ch.15 S7,,1825 crisis; 1836 prosperity; 1837-38 depression; 1842 lockouts; 1845 prosperity; 1847 crisis.
+2,INSTANCE,E-V3-021,Destruction of capital as crisis resolution,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.15,,Periodic devaluation of existing capital restores conditions of profitability; crisis as violent resolution of contradic
+2,INSTANCE,E-V3-041,Crisis of 1847 -- full narrative,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.25-26,,Crop failure -> gold drain -> discount rate 3% to 10% -> suspension of Bank Act -> partial recovery.
+2,INSTANCE,E-V3-042,Crisis of 1857 -- full narrative,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.25-26,,Overstone claimed Bank Act ensured prosperity in June; by November it had to be suspended.
+2,INSTANCE,E-V3-043,Crisis of 1825,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.34,,Even in 1825 the issue of old one-pound notes broke the crisis; credit of notes remained unshaken.
+2,INSTANCE,E-V3-050,Gurney on panic -- safety over profit,L4,evidences,,,E4 (Author),Vol.III,Vol.III Ch.25,Samuel Gurney,
+2,INSTANCE,E-V3-055,Twells -- sees crisis approaching,L4,evidences,,,E4 (Author),Vol.III,Vol.III Ch.34,Twells,
+2,INSTANCE,E-V3-057,Pease -- hoarding during 1847 crisis,L4,evidences,,,E4 (Author),Vol.III,Vol.III Ch.26,Mr. Pease,
+0,CONCEPT,A01,Price,L3,degree=6 centrality=2.5 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,deviates_from,contradictory,Value (L1),,,Vol.III Ch.10,,
+2,INSTANCE,E-V3-011,Price of production = k + average profit,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.9,,Price of production as the transformed form of value; sum of cost price and average profit.
+0,CONCEPT,A07,Overproduction,L3,degree=5 centrality=2.0 density=0.8 L4=4,,,,,,,
+1,RELATION,,,,is_not_absolute_but,contradictory,Capitalist Prod. Relations (L1),,,Vol.III Ch.15,,
+1,RELATION,,,,manifests,contradictory,Rate of Profit (L2),,,Vol.III Ch.15,,
+2,INSTANCE,E-V2-015,Overproduction in Dept II from I's accumulation,L4,exemplifies,,,E3 (Quantitative),Vol.II,Vol.II Ch.21,,"Instead of 2,000 I(v+s), only 1,500 exchangeable for 2,000 IIc. Overproduction in II equal in volume to expansion of pro"
+2,INSTANCE,E-V2-024,Say on impossibility of general overproduction,L4,critiques_via,,,E4 (Author),Vol.II,Vol.II Ch.20-21,Jean-Baptiste Say,
+2,INSTANCE,E-V3-017,Plethora of capital,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.15,,"Plethora of capital arises from same causes as relative overpopulation: unemployed capital at one pole, unemployed worke"
+2,INSTANCE,E-V3-018,Overproduction as overaccumulation,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.15,,"Overproduction of capital, not of individual commodities -- although it always includes overproduction of commodities -- i"
+0,CONCEPT,A09,Financial Speculation,L3,degree=5 centrality=2.0 density=0.6 L4=3,,,,,,,
+1,RELATION,,,,destabilizes,contradictory,Economic Crises (L3),,,Vol.III Ch.27,,
+2,INSTANCE,E-V3-016,Speculation driven by falling productive profits,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.15,,"The mass of small dispersed capitals is driven along the adventurous road of speculation, credit frauds, stock swindles,"
+2,INSTANCE,E-V3-045,"Commodity speculation -- cotton, sugar, grain losses",L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.25,,Almost every kind of foreign produce was sold at a great loss; arose from very large import without equal consumption.
+2,INSTANCE,E-V3-046,India-Manchester trade losses,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.25,,"If I lay out 6s. in Manchester, I get 5s. back in India; if I lay out 6s. in India, I get 5s. back in London."
+0,CONCEPT,A03,Class Struggle,L3,degree=4 centrality=1.5 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,resists,contradictory,Exploitation (L1),,,Vol.I Ch.10,,
+1,RELATION,,,,determines_length_of,contradictory,Working Day (L2),,,Vol.I Ch.10,,
+1,RELATION,,,,contradicts,criticism,Surplus Value (L1),,,Vol.I Ch.5,,
+1,RELATION,,,,mediates_between,mediation,Commodity (L1),,,Vol.I Ch.4,,
+0,CONCEPT,A08,Debt,L3,degree=4 centrality=1.5 density=0.5 L4=2,,,,,,,
+1,RELATION,,,,is_form_of,structural,Fictitious Capital (L3),,,Vol.III Ch.29,,
+2,INSTANCE,E-V1-072,National debt as lever of accumulation,L4,exemplifies,,,E5 (Institution),Vol.I,Vol.I Ch.31,,
+2,INSTANCE,E-V3-061,National debt figures -- England,L4,quantifies,,,E3 (Quantitative),Vol.III,Vol.III Ch.29-30,,Marx cites national debt as paradigm of fictitious capital: spent capital represented by negotiable securities.
+0,CONCEPT,A11,Stocks & Shares,L3,degree=4 centrality=1.5 density=0.25 L4=1,,,,,,,
+1,RELATION,,,,separates_ownership_from,transformational,Capital (L1),,,Vol.III Ch.27,,
+2,INSTANCE,E-V3-034,Stocks as claims on future profits,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.29,,Stocks are titles of ownership representing real capital but whose market value can diverge entirely from it.
+0,CONCEPT,A02,Imperialism,L3,degree=3 centrality=1.0 density=0.0 L4=0,,,,,,,
+0,CONCEPT,A05,Financial Capital,L3,degree=3 centrality=1.0 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,is_precondition_for,transformational,Imperialism (L3),,,Vol.III Ch.27 (Engels note),,
+1,RELATION,,,,emerges_from,transformational,Credit System (L3),,,Vol.III Ch.27,,
+1,RELATION,,,,represents_fusion_of,transformational,Interest-Bearing Capital (L2),,,Vol.III Ch.27,,
+0,CONCEPT,A10,Financial Markets,L3,degree=3 centrality=1.0 density=0.0 L4=0,,,,,,,
+1,RELATION,,,,is_arena_of,structural,Financial Speculation (L3),,,Vol.III Ch.27,,
+1,RELATION,,,,trades,structural,Fictitious Capital (L3),,,Vol.III Ch.27,,
+0,CONCEPT,A12,Monetary Policy,L3,degree=3 centrality=1.0 density=1.67 L4=5,,,,,,,
+1,RELATION,,,,is_constrained_by,structural,Credit System (L3),,,Vol.III Ch.29,,
+1,RELATION,,,,regulates,instrumental,Interest-Bearing Capital (L2),,,Vol.III Ch.29,,
+2,INSTANCE,E-V3-038,Bank Charter Act of 1844,L4,regulates_instance,,,E5 (Institution),Vol.III,Vol.III Ch.34,,Divided Bank into Issue and Banking departments; artificially restricted note issue; had to be suspended in 1847 and 185
+2,INSTANCE,E-V3-039,Suspension of Bank Act 1847,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.34,,Government suspended the Bank Act on October 25; the assurance that notes would be issued sufficed to restore confidence
+2,INSTANCE,E-V3-040,Suspension of Bank Act 1857,L4,exemplifies,,,E1 (Historical),Vol.III,Vol.III Ch.34,,Issue of notes exceeding the legal amount reached almost one million; the crisis of 1857 proved the maximum did not suff
+2,INSTANCE,E-V3-052,Tooke on currency and credit,L4,critiques_via,,,E4 (Author),Vol.III,Vol.III Ch.34,Thomas Tooke,
+2,INSTANCE,E-V3-053,J.S. Mill on Bank Act preventing speculation,L4,critiques_via,,,E4 (Author),Vol.III,Vol.III Ch.34,John Stuart Mill,
+0,CONCEPT,A13,Unproductive Labour,L3,degree=3 centrality=1.0 density=0.33 L4=1,,,,,,,
+1,RELATION,,,,is_employed_by,structural,Commercial Capital (L2),,,Vol.II Ch.6,,
+2,INSTANCE,E-V3-029,Shop assistants -- unproductive labour,L4,exemplifies,,,E2 (Industry),Vol.III,Vol.III Ch.17,,Commercial workers create no value but enable the merchant to appropriate surplus value produced elsewhere.
